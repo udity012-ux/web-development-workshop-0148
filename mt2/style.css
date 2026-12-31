@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    background-color: #e9dcee;
+}
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    padding: 15px;
+}
+.header {
+    background-color: #1a3f7a;
+    color: white;
+    padding: 12px 15px;
+    border-radius: 8px 8px 0 0;
+}
+.header h1 {
+    font-size: 22px;
+}
+.navbar {
+    background-color: #1a3f7a;
+    padding: 8px 15px;
+    margin-top: 5px;
+}
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    margin-right: 18px;
+}
+.card {
+    display: flex;
+    gap: 30px;
+    border: 1.5px solid #1a3f7a;
+    border-radius: 8px;
+    padding: 25px;
+    margin-top: 15px;
+    background: #fdfdfd;
+}
+.product-image {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.laptop {
+    width: 230px;
+}
+.screen {
+    width: 230px;
+    height: 130px;
+    background: #0b4db3;
+    border: 6px solid #1a1a1a;
+    border-radius: 6px 6px 0 0;
+    position: relative;
+    overflow: hidden;
+}
+.circle {
+    width: 90px;
+    height: 90px;
+    background: #6cb8e8;
+    border-radius: 50%;
+    position: absolute;
+    right: 35px;
+    bottom: -15px;
+}
+.base {
+    width: 260px;
+    height: 12px;
+    background: #d3d3d3;
+    margin-left: -15px;
+    clip-path: polygon(8% 0, 92% 0, 100% 100%, 0 100%);
+}
+.product-details {
+    flex: 1;
+}
+.product-details h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+.subtitle {
+    color: #555;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+.product-details h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+.product-details ul {
+    list-style: none;
+    font-size: 13px;
+    color: #333;
+    line-height: 22px;
+    margin-bottom: 20px;
+}
+.product-details ul li::before {
+    content: "• ";
+}
+.price-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.price {
+    color: blue;
+    font-size: 20px;
+    font-weight: bold;
+}
+.btn {
+    border: none;
+    padding: 7px 12px;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.buy {
+    background-color: #50565a;
+}
+.cart {
+    background-color: #f7d9a8;
+}
